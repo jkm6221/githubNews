@@ -1,0 +1,90 @@
+{
+  "schema": 3,
+  "date": "2026-12-07",
+  "period": "weekly",
+  "languages": [
+    "all",
+    "typescript",
+    "python",
+    "go",
+    "rust"
+  ],
+  "count": 5,
+  "degraded": true,
+  "contentHash": "sha256:07a080746abb119186532d37017e8e1a4bd063385f2ca405ceddf07496d5cf7d",
+  "contentHashAlgo": "jcs-sha256-v1",
+  "coreVersion": "0.13.4",
+  "generatedAt": "2026-12-07T01:14:17.601243Z",
+  "repos": [
+    {
+      "fullName": "magnitudedev/magnitude",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "language": "rust",
+      "stars": 10647,
+      "starsInPeriod": 1004,
+      "forks": 793,
+      "rank": 1,
+      "source": "trending-html",
+      "summary": "开源本地推理引擎，将模型分布到GPU、内存与SSD，让普通Mac和PC也能运行大模型。",
+      "summaryLang": "zh",
+      "summarySource": "model"
+    },
+    {
+      "fullName": "lbjlaq/Antigravity-Manager",
+      "url": "https://github.com/lbjlaq/Antigravity-Manager",
+      "description": "Professional Antigravity Account Manager \u0026 Switcher. One-click seamless account switching for Antigravity Tools. Built with Tauri v2 + React (Rust).专业的 Antigravity 账号管理与切换工具。为 Antigravity 提供一键无缝账号切换功能。",
+      "language": "rust",
+      "stars": 35026,
+      "starsInPeriod": 570,
+      "forks": 3666,
+      "rank": 2,
+      "source": "trending-html",
+      "summary": "基于 Tauri v2 与 React 的桌面工具，为 Antigravity 提供多账号管理与一键无缝切换。",
+      "summaryLang": "zh",
+      "summarySource": "model"
+    },
+    {
+      "fullName": "LootJunkieAzza/NVForever",
+      "url": "https://github.com/LootJunkieAzza/NVForever",
+      "description": "NVForever Rebuilt New Vegas Game Engine in Rust",
+      "language": "rust",
+      "stars": 371,
+      "starsInPeriod": 135,
+      "forks": 60,
+      "rank": 3,
+      "source": "trending-html",
+      "summary": "用Rust重写《辐射：新维加斯》的游戏引擎，面向希望在现代平台运行或研究它的开发者。",
+      "summaryLang": "zh",
+      "summarySource": "model"
+    },
+    {
+      "fullName": "grapedjuice/ytm-rs",
+      "url": "https://github.com/grapedjuice/ytm-rs",
+      "description": "Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes.",
+      "language": "rust",
+      "stars": 3403,
+      "starsInPeriod": 1512,
+      "forks": 280,
+      "rank": 4,
+      "source": "trending-html",
+      "summary": "原生 YouTube Music 桌面客户端，跨 Windows、macOS 和 Linux，非 Electron，支持同步歌词。",
+      "summaryLang": "zh",
+      "summarySource": "model"
+    },
+    {
+      "fullName": "rustdesk/rustdesk",
+      "url": "https://github.com/rustdesk/rustdesk",
+      "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
+      "language": "rust",
+      "stars": 133595,
+      "starsInPeriod": 1640,
+      "forks": 21812,
+      "rank": 5,
+      "source": "trending-html",
+      "summary": "可自建服务器的开源远程桌面软件，作为 TeamViewer 的替代方案。",
+      "summaryLang": "zh",
+      "summarySource": "model"
+    }
+  ]
+}
