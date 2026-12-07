@@ -18,7 +18,7 @@
 
 | 日期 | 数量 | 降级 | 摘要 |
 |---|---|---|---|
-| 2026-12-07 | 5 | true | [2026-W50](trending/weekly/2026/2026-W50.md) |
+| 2026-12-07 | 65 | false | [2026-W50](trending/weekly/2026/2026-W50.md) |
 | 2026-12-01 | 59 | false | [2026-W49](trending/weekly/2026/2026-W49.md) |
 | 2026-11-26 | 57 | false | [2026-W48](trending/weekly/2026/2026-W48.md) |
 | 2026-11-17 | 53 | true | [2026-W47](trending/weekly/2026/2026-W47.md) |
