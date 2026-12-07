@@ -1,0 +1,62 @@
+{
+  "schema": 3,
+  "date": "2026-12-07",
+  "period": "daily",
+  "languages": [
+    "all",
+    "typescript",
+    "python",
+    "go",
+    "rust"
+  ],
+  "count": 3,
+  "degraded": true,
+  "contentHash": "sha256:6ec14deeefc96a800521d9da29eaf7d8a6d8dc3c6ffb4441ef7263a4f9dc554e",
+  "contentHashAlgo": "jcs-sha256-v1",
+  "coreVersion": "0.13.4",
+  "generatedAt": "2026-12-07T01:09:17.8455Z",
+  "repos": [
+    {
+      "fullName": "dmtrKovalenko/fframes",
+      "url": "https://github.com/dmtrKovalenko/fframes",
+      "description": "programmatic video rendering framework that is actually fast",
+      "language": "rust",
+      "stars": 6084,
+      "starsInPeriod": 321,
+      "forks": 185,
+      "rank": 1,
+      "source": "trending-html",
+      "summary": "用代码程序化生成视频的渲染框架，主打高性能，适合需要自动化批量产出视频的开发者。",
+      "summaryLang": "zh",
+      "summarySource": "model"
+    },
+    {
+      "fullName": "donutbrowser/donutbrowser",
+      "url": "https://github.com/donutbrowser/donutbrowser",
+      "description": "The Most Private Anti-Detect Browser 🍩",
+      "language": "rust",
+      "stars": 4810,
+      "starsInPeriod": 144,
+      "forks": 523,
+      "rank": 2,
+      "source": "trending-html",
+      "summary": "注重隐私的反检测浏览器，通过隔离浏览器指纹降低被追踪和识别的风险。",
+      "summaryLang": "zh",
+      "summarySource": "model"
+    },
+    {
+      "fullName": "LadybirdBrowser/ladybird",
+      "url": "https://github.com/LadybirdBrowser/ladybird",
+      "description": "Truly independent web browser",
+      "language": "rust",
+      "stars": 70781,
+      "starsInPeriod": 159,
+      "forks": 3421,
+      "rank": 3,
+      "source": "trending-html",
+      "summary": "一个真正独立的网页浏览器项目，致力于摆脱对现有主流浏览器技术栈的依赖。",
+      "summaryLang": "zh",
+      "summarySource": "model"
+    }
+  ]
+}
